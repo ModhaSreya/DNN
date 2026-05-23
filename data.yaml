@@ -1,0 +1,10 @@
+path: /home/modhasl/yolo/dataset_split
+train: train/images
+val: val/images
+nc: 5
+names:
+  0: person
+  1: car
+  2: pole
+  3: bicycle
+  4: bus
